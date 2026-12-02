@@ -1,13 +1,13 @@
 {
   "jsonVersion": 1,
   "version": {
-    "code": 277,
-    "name": "2.7.7"
+    "code": 278,
+    "name": "2.7.8"
   },
   "update": {
     "enabled": true,
-    "force": false,
-    "url": "https://drive.usercontent.google.com/download?id=1phZ5NNDoTVSerCViob_IHSOx5yypE3xf&export=download&authuser=0"
+    "force": true,
+    "url": ""
   },
-  "message": "update mà còn phiên bản cũ thì tải từ link đi update thêm tool check live fb  updste hổ trợ proxy reg pro5"
+  "message": " muốn update thì ib gửi tool mua key vĩnh viễn ib tele @phongletran2016 "
 }
