@@ -1,13 +1,13 @@
 {
   "jsonVersion": 1,
   "version": {
-    "code": 277,
-    "name": "2.7.7"
+    "code": 278,
+    "name": "2.7.8"
   },
   "update": {
     "enabled": true,
-    "force": false,
+    "force": true,
     "url": ""
   },
-  "message": " update thêm tool xsmm fb và pro5 muốn update thì ib gửi tool mua key vĩnh viễn ib tele @phongletran2016 "
+  "message": " update thêm tool xsmm fb và pro5 muốn update thì ib gửi tool mua key vĩnh viễn 150k ib tele @phongletran2016 "
 }
