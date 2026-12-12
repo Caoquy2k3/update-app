@@ -1,13 +1,13 @@
 {
   "jsonVersion": 1,
   "version": {
-    "code": 278,
-    "name": "2.7.8"
+    "code": 279,
+    "name": "2.7.9"
   },
   "update": {
     "enabled": true,
     "force": true,
-    "url": "https://drive.usercontent.google.com/download?id=1pSfxhqTS03U3Mui2aAU1HLaQBzxijRN_&export=download&authuser=0"
+    "url": "https://drive.usercontent.google.com/download?id=1aAh8Ozj7S-t23WThRID5WVqyilJZ3LIi&export=download&authuser=0"
   },
-  "message": " update thêm tool xsmm fb chưa test chạy pro5 chưa có acc page để test niếu ko chạy đc thì chạy tạm acc chính đi  [lưu ý cài xong thì xóa dữ liệu app tránh lỗi ko thì xóa cả app tải lại] "
+  "message": "fix lỗi 1 số proxy khi chạy bị crash [lưu ý cài xong thì xóa dữ liệu app tránh lỗi ko thì xóa cả app tải lại] "
 }
