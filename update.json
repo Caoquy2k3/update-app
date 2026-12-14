@@ -1,13 +1,13 @@
 {
   "jsonVersion": 1,
   "version": {
-    "code": 279,
-    "name": "2.7.9"
+    "code": 280,
+    "name": "2.8.0"
   },
   "update": {
     "enabled": true,
     "force": true,
-    "url": "https://drive.usercontent.google.com/download?id=1aAh8Ozj7S-t23WThRID5WVqyilJZ3LIi&export=download&authuser=0"
+    "url": "https://drive.usercontent.google.com/download?id=1rm0Oyc9Z9MgPipwg6FCwmyw0Lbb27Tlb&export=download&authuser=0"
   },
-  "message": "fix lỗi 1 số proxy khi chạy bị crash [lưu ý cài xong thì xóa dữ liệu app tránh lỗi ko thì xóa cả app tải lại] "
+  "message": "update đồ các thứ [lưu ý cài xong thì xóa dữ liệu app tránh lỗi ko thì xóa cả app tải lại] "
 }
