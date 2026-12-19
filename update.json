@@ -1,13 +1,13 @@
 {
   "jsonVersion": 1,
   "version": {
-    "code": 281,
-    "name": "2.8.1"
+    "code": 282,
+    "name": "2.8.2"
   },
   "update": {
     "enabled": true,
     "force": true,
-    "url": "https://drive.usercontent.google.com/download?id=1G57pyhRv34NNz-7vTKRPWrANPSJMtnKI&export=download&authuser=0"
+    "url": "https://drive.usercontent.google.com/download?id=1VCn21d0eNWHxkPpTUx_Ivx3LxNrVIidX&export=download&authuser=0"
   },
   "message": "fixx lỗi ứng dụng sài dc lại bth ae chạy đi [lưu ý cài xong thì xóa dữ liệu app tránh lỗi ko thì xóa cả app tải lại] "
 }
